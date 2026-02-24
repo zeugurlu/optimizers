@@ -1,4 +1,4 @@
-# Deep Learning Project  
+# Advanced Deep Learning 
 ## KMNIST Classification with Optimizer Comparison
 
 ---
